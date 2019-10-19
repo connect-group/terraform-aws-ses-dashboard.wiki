@@ -24,30 +24,31 @@ Now that all of the components are in place, you can create a Lambda function. T
 
 8. Under **Environment variables**, specify the following keys and values:
 
-### Keys and Values
+**Keys and Values**
+
 * QueueURL	
    * The URL of the Amazon SQS queue you created in Part 2: Create a Queue in Amazon Simple Queue Service.	
    * https://sqs.us-east-1.amazonaws.com/999623213###/sample-queue-name
 
 * Region
    * The AWS Region in which you created the Amazon SNS topic in Part 1: Create a Topic in Amazon Simple Notification Service.
-   * us-east-1
+   * Example: `us-east-1`
 
 * ToAddr
    * [Optional] The email address that will receive the bounce and complaint report.
-   * robert@example.com
+   * Example: `robert@example.com`
 
 * SrcAddr
    * [Optional] The email address that will send the bounce and complaint report.
-   * reports@example.com
+   * Example: `reports@example.com`
 
 * BucketName
    * The name of the Amazon S3 bucket you created in Part 3: Create an Amazon Simple Storage Service Bucket.
-   * sample-s3-bucket
+   * Example: `sample-s3-bucket`
 
 * BucketPrefix
    * [Optional] If you want to save the dashboards in a folder in the Amazon S3 bucket, specify the path here. The path you specify must end with a forward slash (/).
-   * SES/reports/
+   * Example: `SES/reports/`
 
 9. Under **Basic settings**, make the following selections:
 
