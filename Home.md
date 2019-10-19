@@ -1,4 +1,4 @@
-`The original article on which the AWS SES Dashboard was based has been removed (for now); here is a summary.`
+> `The original article on which the AWS SES Dashboard was based has been removed (for now); presumably because the AWS Web Console has changed and the instructions are a little out dated.  For those who need to review it, here is a reproduction.`
 
 # Appendix: Create a Deliverability Dashboard
 
