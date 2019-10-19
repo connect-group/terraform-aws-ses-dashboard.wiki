@@ -14,4 +14,4 @@ In this procedure, you create a new queue in Amazon SQS and subscribe to the top
    * For **Choose a Topic**, choose the topic you created in [Part 1: Create a Topic in Amazon Simple Notification Service](https://github.com/connect-group/terraform-aws-ses-dashboard/wiki/Part-1:-Create-a-Topic-in-Amazon-Simple-Notification-Service).
 
      Choose **Subscribe**.
-10. Proceed to Part 3: Create an Amazon Simple Storage Service Bucket.
+10. Proceed to [Part 3: Create an Amazon Simple Storage Service Bucket](https://github.com/connect-group/terraform-aws-ses-dashboard/wiki/Part-3:-Create-an-Amazon-Simple-Storage-Service-Bucket).
