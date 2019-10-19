@@ -7,4 +7,4 @@ This procedure describes how to create and configure an Amazon S3 bucket to stor
 3. On the **Create bucket** window, for **Bucket name**, type a name for the bucket.
 4. For **Region**, choose the AWS Region in which you want to create the Amazon S3 bucket. Choose **Next**.
 5. On the **Set properties** and **Set permissions** screens, choose **Next**. On the Review screen, choose Create bucket.
-6. Proceed to [Part 4: Create AWS Identity and Access Management Policies and Roles](https://github.com/connect-group/terraform-aws-ses-dashboard/wiki/Part-4:-Create-AWS-Identity-and-Access-Management Policies-and-Roles).
+6. Proceed to [Part 4: Create AWS Identity and Access Management Policies and Roles](https://github.com/connect-group/terraform-aws-ses-dashboard/wiki/Part-4:-Create-AWS-Identity-and-Access-Management-Policies-and-Roles).
