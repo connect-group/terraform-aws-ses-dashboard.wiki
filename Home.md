@@ -14,7 +14,7 @@ When you complete the steps in this section, you will receive an email every day
 
 There are several steps required to create and deploy this dashboard:
 
-* Part 1: Create a Topic in Amazon Simple Notification Service contains procedures for creating an Amazon SNS topic. Amazon SNS topics are access points for people who want to receive specific notifications.
+* [Part 1: Create a Topic in Amazon Simple Notification Service](https://github.com/connect-group/terraform-aws-ses-dashboard/wiki/Part-1:-Create-a-Topic-in-Amazon-Simple-Notification-Service) contains procedures for creating an Amazon SNS topic. Amazon SNS topics are access points for people who want to receive specific notifications.
 
 * Part 2: Create a Queue in Amazon Simple Queue Service contains procedures for creating an Amazon SQS queue. This Amazon SQS queue collects the bounce and complaint notifications from Amazon SNS and passes them to an AWS Lambda function for further processing.
 
