@@ -7,4 +7,4 @@ The first step in creating a bounce and complaint tracking dashboard is to creat
 3. For **Topic name**, enter a name for the topic.
 4. For **Display name**, enter a display name for the topic.
 5. Choose **Create topic**.
-6. Proceed to Part 2: Create a Queue in Amazon Simple Queue Service.
+6. Proceed to [Part 2: Create a Queue in Amazon Simple Queue Service](https://github.com/connect-group/terraform-aws-ses-dashboard/wiki/Part-2:-Create-a-Queue-in-Amazon-Simple-Queue-Service).
